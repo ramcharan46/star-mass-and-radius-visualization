@@ -1,4 +1,4 @@
-# Star Mass and Radius Visualization
+# Star Mass and Radius Visualization — PRO-C132
 
 Builds a Plotly scatter plot of mass versus radius, using gravity to size the markers.
 
